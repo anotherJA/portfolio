@@ -1,0 +1,11 @@
+name: fenicsx-clean
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - fenics-dolfinx>=0.10
+  - petsc4py
+  - mpich
+  - python-gmsh
+  - numpy
+  - scipy
+  - matplotlib
